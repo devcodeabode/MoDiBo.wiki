@@ -1,4 +1,4 @@
-Note: Depends on devcodeabode/MoDiBo#9
+Note: Depends on [devcodeabode/MoDiBo#9](https://github.com/devcodeabode/MoDiBo/issues/9)
 
 ```js
 /**
