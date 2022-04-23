@@ -8,7 +8,7 @@ Note: Depends on [devcodeabode/MoDiBo#9](https://github.com/devcodeabode/MoDiBo/
  */
 
 /**
- * A one stop shop for all things a Spike Plugin could need!
+ * A one stop shop for all things a MoDiBo Plugin could need!
  */
 const utils = require("../../utils.js");
 /**
