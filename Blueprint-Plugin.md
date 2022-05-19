@@ -51,27 +51,6 @@ function help(command, args) {
 function processCommand(command, args, bot, message) {}
 
 /**
- * Handles reactions added/removed to embeds sent by this plugin. To receive anything in this function, plugins must...
- *  + Have this function exported
- *  + Send a message as an embed through MoDiBo
- *  + Have the sent message cached. Either the message was sent during the current running session of the bot, or cached using onBotStart
- *  + The title of the embed starts with `${NAME}: `
- *  + A user other than MoDiBo added or removed the reaction
- * @param {Discord.MessageReaction} reaction Message Reaction object for the reaction added/removed.
- * @param {Discord.User} user User who applied reaction/User whose reaction was removed.
- * @param {boolean} add True if reaction added, False if removed.
- * @param {Discord.Client} bot The instantiated Discord Bot object.
- */
-function processReaction(reaction, user, add, bot) {
-  spikeKit.logger.log(
-    "debug",
-    `${user.username} ${add ? "Added" : "Removed"} a reaction on ${
-      reaction.message.author.username
-    }'s message: :${reaction.emoji.name}:.`
-  );
-}
-
-/**
  * Runs when the bot is first started if exported below.
  * @param {Discord.Client} bot The instantiated Discord Bot object.
  */
@@ -87,8 +66,7 @@ module.exports = {
   COMMANDS,
   help,
   processCommand,
-  // processReaction,
-  // onBotStart,
+  onBotStart,
 };
 
 ```
