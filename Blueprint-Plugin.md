@@ -25,7 +25,7 @@ const AUTHOR = "Some Person";
  */
 const SHORT_HELP = `${NAME} by ${AUTHOR}: Help text here!`;
 /**
- * Commands supported by this plugin. Do not include the prefix.
+ * Commands supported by this plugin. Do not include the prefix. Only required if processCommand is exported.
  * Good: command
  * Bad: $command
  */
@@ -51,6 +51,19 @@ function help(command, args) {
 function processCommand(command, args, bot, message) {}
 
 /**
+ * Handles all incoming messages.
+ * @param {Discord.Client} bot The instantiated Discord Bot object.
+ * @param {Discord.Message} message An object representing the message sent.
+ */
+function processMessage(bot, message) {}
+
+/**
+ * Called after all plugins loaded to start tasks on an interval.
+ * @param {Discord.Client} bot The instantiated Discord Bot object.
+ */
+function startCron(bot) {}
+
+/**
  * Runs when the bot is first started if exported below.
  * @param {Discord.Client} bot The instantiated Discord Bot object.
  */
@@ -66,6 +79,8 @@ module.exports = {
   COMMANDS,
   help,
   processCommand,
+  processMessage,
+  startCron,
   onBotStart,
 };
 
