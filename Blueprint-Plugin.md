@@ -6,7 +6,7 @@
 /**
  * A one stop shop for all things a MoDiBo Plugin could need!
  */
-const utils = require("../../utils.js");
+const utils = require("../../src/utils.js");
 
 /**
  * The display name of the plugin.
