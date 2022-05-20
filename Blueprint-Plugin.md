@@ -34,7 +34,7 @@ const COMMANDS = ["command1", "command2"];
 /**
  * Handles help requests for this plugin.
  * @param {string} [command=null] If processCommand is exported, the command issued, without the prefix.
- * @param {string} [args=null] If processCommand is exported, he rest of the message.
+ * @param {string} [args=null] If processCommand is exported, the rest of the message.
  * @returns Help text to be sent back to the user.
  */
 function help(command = null, args = null) {
