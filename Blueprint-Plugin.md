@@ -64,10 +64,10 @@ function processMessage(bot, message) {}
 function startCron(bot) {}
 
 /**
- * Runs when the bot is first started if exported below.
+ * Runs when the plugin is first loaded if exported below.
  * @param {Discord.Client} bot The instantiated Discord Bot object.
  */
-function onBotStart(bot) {
+function onLoad(bot) {
   utils.logger.log("debug", `${NAME} has started.`);
 }
 
@@ -81,7 +81,7 @@ module.exports = {
   processCommand,
   processMessage,
   startCron,
-  onBotStart,
+  onLoad,
 };
 
 ```
