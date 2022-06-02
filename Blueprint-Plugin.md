@@ -9,6 +9,11 @@
 const utils = require("../../src/utils.js");
 
 /**
+ * Access to the configuration
+ */
+const configManager = require("../../src/configManager.js");
+
+/**
  * The display name of the plugin.
  */
 const NAME = "The Name";
